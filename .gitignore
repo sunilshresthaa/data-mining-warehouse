@@ -1,4 +1,7 @@
+# Ignore everything first
 *
+
+# Allow important folders
 !Week 1/
 !Week 2/
 !Week 3/
@@ -7,4 +10,12 @@
 !Week 6/
 !Week 7/
 !Week 8/
+
+# Allow gitignore itself
 !.gitignore
+
+# Allow notebooks and datasets inside folders
+!**/*.ipynb
+!**/*.csv
+!**/*.json
+!**/*.py
